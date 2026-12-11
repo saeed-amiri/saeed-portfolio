@@ -59,6 +59,12 @@
       "title": "DFT",
       "image": "assets/dft.png",
       "link": "assets/dft.png"
+    },
+    {
+      "id": "cert-ai-rag",
+      "title": "Mastering RAG: Build Smart, Data-Driven Application",
+      "image": "assets/dft.png",
+      "link": "assets/dft.png"
     }
   ]
 }
