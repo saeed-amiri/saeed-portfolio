@@ -65,6 +65,12 @@
       "title": "Mastering RAG: Build Smart, Data-Driven Application",
       "image": "assets/AI-Mastering-RAG.png",
       "link": "assets/AI-Mastering-RAG.png"
+    },
+    {
+      "id": "cert-ai-funds",
+      "title": "Fundamentals of AI Agents",
+      "image": "assets/Fundamentals_of_AI_Agents.png",
+      "link": "assets/Fundamentals_of_AI_Agents.png"
     }
   ]
 }
