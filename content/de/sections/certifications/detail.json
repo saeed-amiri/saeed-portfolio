@@ -38,6 +38,10 @@
     {
       "src": "assets/Fundamentals_of_AI_Agents.png",
       "alt": "AI Fundamentals"
+    },
+    {
+      "src": "assets/assets/ibm_qhpc.png",
+      "alt": "Integrating quantum and high-performance computing"
     }
   ],
   "links": []
